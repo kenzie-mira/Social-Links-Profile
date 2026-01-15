@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+:root {
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --Grey700: hsl(0, 0%, 20%);
+    --Grey800: hsl(0, 0%, 12%);
+    --Grey900: hsl(0, 0%, 8%);
+    --Font-size: 14px;
+    --Weights: 400, 600, 700;
+    --BodyFont: 'Roboto', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: var(--Grey900); 
+    font-family: 'Inter', sans-serif;
+    padding: 20px; 
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--Grey800);
+    padding: 40px;
+    gap: 30px;
+    border-radius: 12px;
+    width: 100%;       
+    max-width: 385px;  
+    height: auto;      
+}
+
+
+.card img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.identity {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+.identity p {
+    font-size: 14px;
+    color: var(--Green);
+}
+.identity h1 {
+    font-size: 24px;
+    color: var(--White);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.bio {
+    font-size: var(--Font-size);
+    color: var(--White);
+}
+.social-list {
+    list-style:  none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.social-list li {
+    width: 300px; 
+    height: 45px; 
+    background-color: var(--Grey700);
+    border-radius: 8px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease; 
+    cursor: pointer;
+}
+.social-list a {
+    text-decoration: none;
+    color: var(--White);
+    font-size: var(--Font-size);
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.social-list li:hover {
+    background-color: var(--Green);
+    color: var(--Grey900);
+}
+
+.social-list li:hover a {
+    color: var(--Grey900);
+}
+
+@media (max-width: 500px) {
+    .card {
+        padding: 25px; 
+    }
+    
+    .identity h1 {
+        font-size: 22px; 
+    }
+}
